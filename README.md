@@ -1,3 +1,5 @@
+# Archived In Favor Of [Sound Lab SDK](https://github.com/SoundLabOrg/SoundLabSDK)
+
 # MusicAI: Zero-Cost Discrete Harmonic Codebook Synthesis and Parametric Memory Grafting
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23859117.svg)](https://doi.org/10.5281/zenodo.23859117)
